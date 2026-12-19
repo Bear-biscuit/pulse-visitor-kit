@@ -1,0 +1,19 @@
+{
+  "name": "pulse-visitor-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "build": "vite build && vite build --mode widget && vite build --mode dock",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "@lucide/vue": "^1.94.0",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.1.2",
+    "vite": "^7.3.8"
+  }
+}

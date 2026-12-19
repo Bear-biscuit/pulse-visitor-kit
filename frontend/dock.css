@@ -1,0 +1,146 @@
+:host {
+  all: initial;
+  container-type: normal;
+  display: block;
+  color: inherit;
+  font-family: inherit;
+  text-align: center;
+  min-width: 0;
+}
+* {
+  scrollbar-width: none;
+}
+::-webkit-scrollbar {
+  display: none;
+}
+.wrap {
+  font: inherit;
+  line-height: 1;
+  text-align: center;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 32px;
+  padding: 4px 8px;
+  margin: 2px auto;
+  background: none;
+  color: inherit;
+  border: 0;
+  border-radius: 5px;
+  font-size: 12px;
+  line-height: 1.5;
+  flex-wrap: wrap;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.67;
+  transition: opacity 0.16s;
+}
+.badge:hover,
+.badge:focus-visible {
+  opacity: 1;
+}
+.badge:focus-visible {
+  outline: 1px solid currentColor;
+  outline-offset: 1px;
+}
+.more {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: 4px;
+}
+.more:before {
+  content: '';
+  width: 2px;
+  height: 2px;
+  border-radius: 50%;
+  background: currentColor;
+}
+@media (max-width: 640px) {
+  .badge {
+    font-size: 11px;
+  }
+}
+dialog {
+  background: transparent;
+  width: min(850px, 96vw);
+  max-width: none;
+  padding: 0;
+  overflow: auto;
+  border: 0;
+  margin: auto;
+  border-radius: 22px;
+}
+dialog::backdrop {
+  background: #11122780;
+  backdrop-filter: blur(4px);
+}
+.inner {
+  container-type: inline-size;
+  position: relative;
+  text-align: left;
+}
+.close {
+  position: absolute;
+  right: 13px;
+  top: 13px;
+  z-index: 2;
+  border: 0;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  background: #9393ac30;
+  color: #82849b;
+  font: 22px Arial;
+}
+.inner .heading {
+  padding-right: 32px;
+}
+@media (max-width: 640px) {
+  .close {
+    right: 9px;
+    top: 19px;
+  }
+}
+
+.card {
+  container-type: inline-size;
+  width: min(100%, 850px);
+  margin: 14px auto;
+  text-align: left;
+}
+.card.narrow,
+dialog.narrow {
+  max-width: 408px;
+}
+.card .expand {
+  display: block;
+  margin: 8px auto 0;
+  background: transparent;
+  color: inherit;
+  font-size: 12px;
+  border: none;
+  padding: 6px;
+}
+.wrap.rose .badge svg {
+  color: #dc6892;
+}
+.wrap.forest .badge svg {
+  color: #299f88;
+}
+.wrap.dark .badge svg {
+  color: #ab98f7;
+}
+.wrap.light .badge svg {
+  color: #8973db;
+}
+.wrap .inner {
+  color-scheme: normal;
+}
