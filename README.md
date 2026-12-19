@@ -5,6 +5,8 @@
 
 Pulse 是一个自托管的访问统计服务。用一个后台管理多个网站，每个站点只需嵌入一段脚本。前端采用 Vue 3 和 Vite，后端使用 Node.js 内置 HTTP 服务与 SQLite。
 
+本项目认可并支持 [LINUX DO 社区](https://linux.do/)。
+
 ![Pulse 访客、浏览量和在线人数示例，使用模拟数据](docs/preview.png)
 
 - 按北京时间展示近 30 天趋势、今日流量排名和实时在线人数。
