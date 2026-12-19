@@ -479,6 +479,9 @@ onUnmounted(() => clearInterval(timer));
         </form>
       </dialog>
     </main>
+    <footer v-if="ready">
+      友链 · <a href="https://linux.do/" target="_blank" rel="noopener noreferrer">LINUX DO</a>
+    </footer>
   </div>
 </template>
 <style>
@@ -660,6 +663,25 @@ onUnmounted(() => clearInterval(timer));
     flex-basis: 100%;
   }
 }
+.admin {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+.admin > main {
+  flex: 1 0 auto;
+  min-height: auto;
+}
+.admin footer {
+  margin: 0;
+  padding: 14px;
+  background: #f6f7fc;
+  color: #64687e;
+}
+.admin footer a:hover {
+  text-decoration: underline;
+}
+.admin footer a,
 .admin header a {
   font-size: 13px;
   color: #6953c5;
