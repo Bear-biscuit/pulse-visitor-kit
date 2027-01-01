@@ -9,7 +9,7 @@
     "dev": "vite"
   },
   "dependencies": {
-    "@lucide/vue": "^1.94.0",
+    "@lucide/vue": "^1.96.0",
     "vue": "^3.5.48"
   },
   "devDependencies": {
